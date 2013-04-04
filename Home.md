@@ -13,7 +13,7 @@
 ### What’s in the box:
 * We have provided the complete project at each step, so if you get lost or stuck, you can always open up the next step and catch up.
 * There's a preconfigured MTConnect agent to test the adapter you will be writing
-* We also provided a small adapter client app (dump.exe) that simple writes the data out to stdout. The default telnet that comes with Windows (not 7) does not format <lf> as <cr><lf> so the output looks ugly.
+* We also provided a small adapter client app (dump.exe) that simple writes the data out to stdout. The default telnet that comes with Windows (not 7) does not format &lt;lf&gt; as &lt;cr&gt;&lt;lf&gt; so the output looks ugly.
 
 ### The following topics will be covered:
 * Creating a simple adapter with a couple of events.
