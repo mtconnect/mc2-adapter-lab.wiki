@@ -1,8 +1,9 @@
 ## Adapter Lab Instructions
 
 ### Prerequisites:
-* Computer: Windows - the oldest we support is XP Circa 2002 with at least SP 2,  Vista and 7 are fine.
+* Computer: Windows - the oldest OS we support is XP Circa 2002 with at least SP 2,  Vista and 7 are fine.
 * Visual Studio 2010 or later, Can be Express. We will only need C#, no other languages are required.
+* .NET 4.0 or later.
 * Some programming experience is helpful. C# is best.
 
 ### Downloads:
