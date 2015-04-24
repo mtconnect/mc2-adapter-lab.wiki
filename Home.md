@@ -7,7 +7,7 @@
 * Some programming experience is helpful. C# is best.
 
 ### Downloads:
-* For MC2 2015 Adapter Workshop, Follow this link to download the materials:
+* For MC2 2015 Adapter Workshop, Follow this link to download the materials
       https://s3-us-west-2.amazonaws.com/mc2adapterlab2015/MC2-2015-Adapter-Lab.zip
 
 * Follow this link to download the materials for MC2 2013 & 2014
